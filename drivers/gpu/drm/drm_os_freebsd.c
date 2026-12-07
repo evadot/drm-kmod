@@ -208,7 +208,7 @@ MODULE_DEPEND(drmn, agp, 1, 1, 1);
 #endif
 MODULE_DEPEND(drmn, linuxkpi, 1, 1, 1);
 MODULE_DEPEND(drmn, linuxkpi_video, 1, 1, 1);
-MODULE_DEPEND(drmn, dmabuf, 1, 1, 1);
+MODULE_DEPEND(drmn, linuxkpi_dmabuf, 1, 1, 1);
 #ifdef CONFIG_DEBUG_FS
 MODULE_DEPEND(drmn, lindebugfs, 1, 1, 1);
 #endif
